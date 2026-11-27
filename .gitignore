@@ -1,0 +1,9 @@
+[Bb]in/ 
+[Oo]bj/ 
+.vs/ 
+*.user 
+appsettings.Development.json 
+secrets.json 
+*.mdf 
+*.ldf 
+*.bak
